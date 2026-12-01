@@ -5,7 +5,7 @@
 <h1 align="center">Leila</h1>
 
 <p align="center">
-  <b>GTA 6 on PC with one click.</b><br>
+  <b>The Leila launcher for VI. One click.</b><br>
   All the public port work merged with my own, in one launcher. By tshado.
 </p>
 
@@ -21,12 +21,12 @@
 ## How to use
 
 1. Download `leila.exe` from [Releases](https://github.com/tshadofr/Leila/releases/latest). Only get it there, and check its SHA-256 (see [Check your download](#check-your-download)).
-2. Open it and pick your game folder, the one with `game_scarlett_master.exe` in it (your own Xbox Series dump, v1.0.2.1).
+2. Open it and pick your game folder.
 3. Press Play.
 
 That's all. The first start preloads the shaders. Everything else is set in the launcher: graphics, DLSS, FSR 3, ray tracing, fullscreen, mouse and keyboard. The mod menu is built in (F4).
 
-Leila runs your own dump of the Xbox Series build of Grand Theft Auto VI (v1.0.2.1) on a Windows PC. You don't have to pick a fork, patch anything or build anything: point it at your game folder once and press Play.
+Leila runs your own copy of the game on a Windows PC. You don't have to pick a fork, patch anything or build anything: point it at your game folder once and press Play.
 
 Leila is my project: the launcher, the mod menu, the save decoding, the window branding and most of the engine patches here are my own work. It runs on an open-source engine, and I took the best fixes from the other open projects into it, so you get all of it in one place. Everything ships as one portable exe. It sets the game up, preloads shaders, fetches DLSS, writes your graphics settings and starts the game.
 
@@ -36,7 +36,7 @@ Leila does not include the game or any of its files. You need your own copy.
 
 **Launcher**
 
-- One portable exe, no installer. Point it once at the folder with `game_scarlett_master.exe` in it.
+- One portable exe, no installer. Point it once at your game folder.
 - Shaders are translated before the first start, with progress shown, and again only when an update changes the shader translator. Pipelines your runs used while loading are built ahead too; the rest are built the first time the game meets them.
 - Graphics settings are written into the game's `settings.xml` before every start (the game writes its defaults back when it closes).
 - NVIDIA DLSS files are downloaded from NVIDIA's own Streamline release when they are needed.
@@ -58,10 +58,10 @@ Leila does not include the game or any of its files. You need your own copy.
 
 - Windows 10 or 11, 64-bit
 - A CPU with AVX2
-- A Direct3D 12 graphics card with a recent driver. NVIDIA RTX cards get DLSS. AMD and Intel cards run on the Series S profile without DLSS and have not been tested
+- A Direct3D 12 graphics card with a recent driver. NVIDIA RTX cards get DLSS. AMD and Intel cards run without DLSS and have not been tested
 - 16 GB of RAM at least (32 GB recommended), and a page file of 24 GB or more on 16 GB
 - An SSD with room for the shader cache
-- Your own dump of the Xbox Series build v1.0.2.1
+- Your own copy of the game
 
 ## Performance
 
@@ -154,4 +154,4 @@ GNU General Public License v3.0, the same as the engine. See `LICENSE`.
 
 ## Disclaimer
 
-Leila does not provide the game or any of its files. Rockstar Games and Take-Two Interactive own Grand Theft Auto and all related marks. Leila is not affiliated with, endorsed by or connected to them.
+Leila does not provide the game or any of its files. Leila is not affiliated with, endorsed by or connected to the game's developer or publisher. All trademarks belong to their owners.
